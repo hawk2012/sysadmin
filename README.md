@@ -1,2 +1,2 @@
-# sysadmin
-Script for system adminostration
+# sysadmin.sh
+Script for system administration
